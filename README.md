@@ -30,7 +30,7 @@ The purpose of TripletAI is to streamline the process of managing supervised lea
 1. Clone the repository:
 
    ```sh
-   git clone https://github.com/AnasOkasha-chambaam/TripletAI
+   git clone https://github.com/anasdevmind/TripletAI
    cd tripletai
    ```
 
